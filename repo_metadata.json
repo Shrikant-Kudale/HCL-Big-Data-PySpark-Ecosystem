@@ -1,0 +1,235 @@
+{
+  "name": "HCL-Big-Data-PySpark-Ecosystem",
+  "description": "12-day production-grade Big Data sprint: Hadoop (HDFS, YARN, MapReduce, Hive, HBase) to Spark 4.x PySpark, Kafka, Structured Streaming, Delta Lake/Iceberg lakehouse, MLlib and an Airflow-orchestrated Telecom + Banking fraud capstone.",
+  "topics": [
+    "big-data",
+    "hadoop",
+    "hdfs",
+    "yarn",
+    "mapreduce",
+    "hive",
+    "hbase",
+    "apache-spark",
+    "pyspark",
+    "spark-4",
+    "kafka",
+    "structured-streaming",
+    "delta-lake",
+    "apache-iceberg",
+    "lakehouse",
+    "medallion-architecture",
+    "mllib",
+    "airflow",
+    "data-engineering",
+    "hcltech"
+  ],
+  "target_month": "2026-11",
+  "date_range": {
+    "start": "2026-11-16",
+    "end": "2026-11-27"
+  },
+  "author": {
+    "name": "Shree",
+    "email": "shree@users.noreply.github.com"
+  },
+  "default_branch": "main",
+  "root_files": [
+    "README.md",
+    "repo_metadata.json",
+    "backdate_commit_pipeline.py",
+    ".gitignore"
+  ],
+  "days": [
+    {
+      "day": 1,
+      "folder": "Day-01",
+      "date": "2026-11-16",
+      "topic": "Enterprise Big Data Foundations & Hadoop Ecosystem Architecture",
+      "files": [
+        "README.md",
+        "cluster_config/hdfs-site.xml",
+        "cluster_config/rack_topology.sh",
+        "cluster_config/yarn-site.xml",
+        "hdfs_ingest.py",
+        "hdfs_ingestion.sh",
+        "metadata.json",
+        "telecom_cdr_sample.csv"
+      ]
+    },
+    {
+      "day": 2,
+      "folder": "Day-02",
+      "date": "2026-11-17",
+      "topic": "MapReduce Paradigm & Distributed Batch Processing Internals",
+      "files": [
+        "README.md",
+        "access_logs_sample.csv",
+        "inmemory_vs_mapreduce.py",
+        "mapper_log_freq.py",
+        "mapper_wordcount.py",
+        "metadata.json",
+        "reducer_log_freq.py",
+        "reducer_wordcount.py",
+        "run_streaming_job.sh",
+        "support_tickets_sample.txt"
+      ]
+    },
+    {
+      "day": 3,
+      "folder": "Day-03",
+      "date": "2026-11-18",
+      "topic": "Apache Hive Data Warehousing, Partitioning, Bucketing & HBase NoSQL",
+      "files": [
+        "README.md",
+        "customers_sample.csv",
+        "hbase_rowkey_design.py",
+        "hbase_shell_commands.sh",
+        "hive_ddl_external_managed.hql",
+        "hive_orc_parquet_compression.hql",
+        "hive_partition_bucket.hql",
+        "metadata.json"
+      ]
+    },
+    {
+      "day": 4,
+      "folder": "Day-04",
+      "date": "2026-11-19",
+      "topic": "Apache Spark 4.x Architecture & Resilient Distributed Datasets (RDDs)",
+      "files": [
+        "README.md",
+        "metadata.json",
+        "noc_logs_sample.log",
+        "rdd_lineage_demo.py",
+        "rdd_log_parser.py",
+        "spark-defaults.conf"
+      ]
+    },
+    {
+      "day": 5,
+      "folder": "Day-05",
+      "date": "2026-11-20",
+      "topic": "PySpark DataFrames, Structured APIs & Complex Nested Data",
+      "files": [
+        "README.md",
+        "explode_transformations.py",
+        "metadata.json",
+        "nested_schema_pipeline.py",
+        "null_safe_wrangling.py",
+        "orders_sample.json"
+      ]
+    },
+    {
+      "day": 6,
+      "folder": "Day-06",
+      "date": "2026-11-21",
+      "topic": "Spark SQL, Window Functions, UDFs & Arrow-Optimized Pandas UDFs",
+      "files": [
+        "README.md",
+        "arrow_pandas_udf.py",
+        "catalyst_explain_plans.py",
+        "metadata.json",
+        "spark_sql_window_analytics.sql",
+        "transactions_sample.csv",
+        "window_analytics.py"
+      ]
+    },
+    {
+      "day": 7,
+      "folder": "Day-07",
+      "date": "2026-11-22",
+      "topic": "Distributed Join Strategies, Data Skew Mitigation & AQE",
+      "files": [
+        "README.md",
+        "aqe_config.py",
+        "aqe_spark_defaults.conf",
+        "join_strategies.py",
+        "metadata.json",
+        "skew_salting.py",
+        "skewed_key_distribution_sample.csv"
+      ]
+    },
+    {
+      "day": 8,
+      "folder": "Day-08",
+      "date": "2026-11-23",
+      "topic": "Memory Management, Caching, Partition Tuning & spark-submit Optimization",
+      "files": [
+        "README.md",
+        "log4j2.properties",
+        "memory_caching_tuning.py",
+        "metadata.json",
+        "partition_tuning.py",
+        "spark-defaults-prod.conf",
+        "spark_submit_prod.sh"
+      ]
+    },
+    {
+      "day": 9,
+      "folder": "Day-09",
+      "date": "2026-11-24",
+      "topic": "Real-Time Event Streaming with Apache Kafka & Spark Structured Streaming",
+      "files": [
+        "README.md",
+        "kafka_consumer.py",
+        "kafka_producer.py",
+        "kafka_topics_setup.sh",
+        "metadata.json",
+        "sample_events.csv",
+        "streaming_dedup.py",
+        "structured_streaming_windows.py"
+      ]
+    },
+    {
+      "day": 10,
+      "folder": "Day-10",
+      "date": "2026-11-25",
+      "topic": "Modern Lakehouse Architecture - Delta Lake & Apache Iceberg (Medallion Pattern)",
+      "files": [
+        "README.md",
+        "cdc_changes_sample.csv",
+        "delta_maintenance.sql",
+        "delta_merge_cdc.py",
+        "iceberg_hidden_partitioning.py",
+        "medallion_delta_pipeline.py",
+        "metadata.json"
+      ]
+    },
+    {
+      "day": 11,
+      "folder": "Day-11",
+      "date": "2026-11-26",
+      "topic": "Distributed Machine Learning at Scale with PySpark MLlib",
+      "files": [
+        "README.md",
+        "addon_interactions_sample.csv",
+        "als_recommender.py",
+        "churn_customers_sample.csv",
+        "metadata.json",
+        "mllib_churn_pipeline.py"
+      ]
+    },
+    {
+      "day": 12,
+      "folder": "Day-12",
+      "date": "2026-11-27",
+      "topic": "End-to-End Capstone - Telecom CDR & Banking Fraud Real-Time Lakehouse Pipeline",
+      "files": [
+        "README.md",
+        "airflow_dag_telecom_banking_lakehouse.py",
+        "bronze_to_silver_gold.py",
+        "cdr_events_sample.csv",
+        "common_config.py",
+        "customer360_skew_join.py",
+        "customer_dim_sample.csv",
+        "fraud_model_training.py",
+        "fraud_scoring_stream.py",
+        "kafka_to_bronze.py",
+        "metadata.json",
+        "payments_events_sample.csv",
+        "pipeline_config.yml",
+        "requirements.txt",
+        "spark_submit_deploy.sh"
+      ]
+    }
+  ]
+}
