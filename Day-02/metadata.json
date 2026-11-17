@@ -1,0 +1,17 @@
+{
+  "day": 2,
+  "date": "2026-11-17",
+  "topic": "MapReduce Paradigm & Distributed Batch Processing Internals",
+  "commit_messages": [
+    "Scaffold Day-02 MapReduce internals module",
+    "Add Hadoop Streaming log-frequency mapper",
+    "Add reducer usable as combiner for log-frequency job",
+    "Add word-count mapper/reducer for support ticket text",
+    "Add YARN streaming job submission script with partitioner config",
+    "Add PySpark equivalent for MapReduce vs in-memory comparison",
+    "Add sample access log and ticket datasets",
+    "Document InputSplit, spill, shuffle-and-sort and reduce phases",
+    "Add MapReduce tuning levers and troubleshooting table",
+    "Add malformed-record counters to streaming mapper"
+  ]
+}
