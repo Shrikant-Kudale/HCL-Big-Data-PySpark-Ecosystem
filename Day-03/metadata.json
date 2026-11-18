@@ -1,0 +1,17 @@
+{
+  "day": 3,
+  "date": "2026-11-18",
+  "topic": "Apache Hive Data Warehousing, Partitioning, Bucketing & HBase NoSQL",
+  "commit_messages": [
+    "Scaffold Day-03 Hive and HBase module",
+    "Add external vs managed Hive table DDL",
+    "Add static and dynamic partition insert patterns",
+    "Add bucketed ORC table with bloom filters",
+    "Add ORC and Parquet compression comparison queries",
+    "Add HBase salted reverse-timestamp row-key design in Python",
+    "Add HBase shell script with pre-split regions",
+    "Add sample customer dimension data",
+    "Document partition pruning, SMB joins and small-file mitigation",
+    "Add Hive and HBase operational runbook"
+  ]
+}
