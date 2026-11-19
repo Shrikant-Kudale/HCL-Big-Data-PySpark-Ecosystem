@@ -1,0 +1,8 @@
+2026-11-19T10:00:01Z host=bts-pn-0412 level=ERROR code=E1042 latency_ms=842 msg="radio link failure"
+2026-11-19T10:00:02Z host=bts-pn-0412 level=INFO code=I0001 latency_ms=12 msg="handover complete"
+2026-11-19T10:00:03Z host=bts-blr-2210 level=ERROR code=E2001 latency_ms=1503 msg="backhaul packet loss"
+2026-11-19T10:00:04Z host=bts-blr-2210 level=WARN code=W0310 latency_ms=410 msg="high prb utilisation"
+CORRUPTED LINE WITHOUT STRUCTURE
+2026-11-19T10:00:05Z host=bts-del-0033 level=ERROR code=E1042 latency_ms=790 msg="radio link failure"
+2026-11-19T10:00:07Z host=bts-pn-0415 level=INFO code=I0001 latency_ms=15 msg="handover complete"
+2026-11-19T10:00:09Z host=bts-pn-0412 level=ERROR code=E3099 latency_ms=2210 msg="s1 setup timeout"

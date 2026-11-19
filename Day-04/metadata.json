@@ -1,0 +1,17 @@
+{
+  "day": 4,
+  "date": "2026-11-19",
+  "topic": "Apache Spark 4.x Architecture & Resilient Distributed Datasets (RDDs)",
+  "commit_messages": [
+    "Scaffold Day-04 Spark architecture and RDD module",
+    "Add fault-tolerant RDD log parser with accumulators",
+    "Add reduceByKey vs groupByKey vs aggregateByKey comparison",
+    "Add lineage, checkpoint and toDebugString demonstration",
+    "Add mapPartitions resource-initialisation pattern",
+    "Add broadcast variable example to RDD demo",
+    "Add sample NOC log file with malformed record",
+    "Add spark-defaults.conf for YARN cluster mode",
+    "Document driver, executors, DAG stages and narrow/wide dependencies",
+    "Add Spark 4.x notes and executor-loss runbook"
+  ]
+}
