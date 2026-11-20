@@ -1,0 +1,4 @@
+{"order_id":"O1001","event_ts":"2026-11-20T09:10:00","customer":{"customer_id":"C1","name":"Asha","address":{"city":"Pune","pincode":"411057"}},"items":[{"sku":"A100","qty":2,"unit_price":120.0},{"sku":"B200","qty":1,"unit_price":80.5}],"attributes":{"channel":"app","coupon":"DIWALI"},"payload":"{\"device\":{\"type\":\"android\",\"os\":\"14\"},\"promo\":{\"pct\":10}}"}
+{"order_id":"O1002","event_ts":"2026-11-20T09:12:30","customer":{"customer_id":"C2","name":"Ravi","address":{"city":"Bengaluru","pincode":"560001"}},"items":[],"attributes":{"channel":"web"},"payload":"{\"device\":{\"type\":\"desktop\"}}"}
+{"order_id":"O1003","event_ts":"2026-11-20T09:15:10","customer":{"customer_id":"C3","name":"Meera","address":{"city":"Pune","pincode":"411001"}},"items":[{"sku":"C300","qty":3,"unit_price":45.0}],"attributes":{"channel":"store"},"payload":"{\"device\":{\"type\":\"pos\"},\"promo\":{\"pct\":5}}"}
+{"order_id":"O1004","event_ts":"BROKEN_TS","customer":
