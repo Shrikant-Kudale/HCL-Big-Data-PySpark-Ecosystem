@@ -1,0 +1,17 @@
+{
+  "day": 5,
+  "date": "2026-11-20",
+  "topic": "PySpark DataFrames, Structured APIs & Complex Nested Data",
+  "commit_messages": [
+    "Scaffold Day-05 DataFrame and nested data module",
+    "Add explicit StructType schema for retail orders",
+    "Add PERMISSIVE corrupt-record quarantine flow",
+    "Add VARIANT parsing with variant_get for payload fields",
+    "Add explode, explode_outer and posexplode examples",
+    "Add higher-order array functions (transform, aggregate, filter)",
+    "Add null-safe wrangling pipeline under ANSI mode",
+    "Add sample nested orders JSON including a corrupt line",
+    "Document complex types and null-handling best practices",
+    "Add troubleshooting notes for from_json and explode explosions"
+  ]
+}
