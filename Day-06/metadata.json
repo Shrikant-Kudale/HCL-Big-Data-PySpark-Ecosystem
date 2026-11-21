@@ -1,0 +1,17 @@
+{
+  "day": 6,
+  "date": "2026-11-21",
+  "topic": "Spark SQL, Window Functions, UDFs & Arrow-Optimized Pandas UDFs",
+  "commit_messages": [
+    "Scaffold Day-06 Spark SQL and UDF module",
+    "Add Spark SQL ranking and lag/lead window analytics",
+    "Add rolling window frames (ROWS and RANGE) in SQL",
+    "Add DataFrame API window analytics with velocity features",
+    "Add Arrow-optimized and Pandas UDF implementations",
+    "Add Catalyst explain plan walkthrough with codegen output",
+    "Add pushdown proof comparing built-in filters vs UDF filters",
+    "Add sample transactions dataset",
+    "Document Catalyst optimizer stages and Tungsten codegen",
+    "Add UDF performance ladder and window troubleshooting table"
+  ]
+}
