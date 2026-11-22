@@ -1,0 +1,17 @@
+{
+  "day": 7,
+  "date": "2026-11-22",
+  "topic": "Distributed Join Strategies, Data Skew Mitigation & AQE",
+  "commit_messages": [
+    "Scaffold Day-07 joins, skew and AQE module",
+    "Add broadcast, sort-merge and shuffle-hash join examples",
+    "Add join hint and SQL hint demonstrations",
+    "Add synthetic skew generator and hot-key detection",
+    "Add salted join implementation limited to hot keys",
+    "Add two-phase salted aggregation for skewed group-by",
+    "Add AQE configuration and runtime join-switch demo",
+    "Add AQE spark-defaults reference configuration",
+    "Document join selection matrix and skew mitigation playbook",
+    "Add skewed key distribution sample and runbook"
+  ]
+}
