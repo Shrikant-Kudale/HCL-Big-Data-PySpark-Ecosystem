@@ -1,0 +1,17 @@
+{
+  "day": 8,
+  "date": "2026-11-23",
+  "topic": "Memory Management, Caching, Partition Tuning & spark-submit Optimization",
+  "commit_messages": [
+    "Scaffold Day-08 memory and tuning module",
+    "Add persistence-level and cache materialization benchmark script",
+    "Add partition sizing helper based on input bytes and cores",
+    "Add repartition vs coalesce vs repartitionByRange examples",
+    "Add production spark-submit template for YARN",
+    "Add production spark-defaults with Kryo and dynamic allocation",
+    "Add log4j2 configuration for executors",
+    "Document unified memory model and executor sizing example",
+    "Add OOM diagnosis checklist and GC tuning notes",
+    "Add small-file mitigation via maxRecordsPerFile output layout"
+  ]
+}
