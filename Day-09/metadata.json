@@ -1,0 +1,17 @@
+{
+  "day": 9,
+  "date": "2026-11-24",
+  "topic": "Real-Time Event Streaming with Apache Kafka & Spark Structured Streaming",
+  "commit_messages": [
+    "Scaffold Day-09 Kafka and Structured Streaming module",
+    "Add Kafka topic provisioning script with ISR settings",
+    "Add card transaction event producer with late and duplicate events",
+    "Add consumer-group reader with manual commits and DLQ",
+    "Add Kafka source streaming job with JSON schema parsing",
+    "Add tumbling and sliding window aggregations with watermark",
+    "Add stateful dedup with foreachBatch Delta merge",
+    "Add RocksDB state store configuration",
+    "Add sample streaming events dataset",
+    "Document offsets, checkpoints and exactly-once semantics with runbook"
+  ]
+}
