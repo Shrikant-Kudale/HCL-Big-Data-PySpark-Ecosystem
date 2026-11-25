@@ -1,0 +1,17 @@
+{
+  "day": 10,
+  "date": "2026-11-25",
+  "topic": "Modern Lakehouse Architecture - Delta Lake & Apache Iceberg (Medallion Pattern)",
+  "commit_messages": [
+    "Scaffold Day-10 lakehouse module",
+    "Add Bronze layer ingestion with lineage columns",
+    "Add Silver validation, quarantine and MERGE upsert logic",
+    "Add Gold daily revenue mart with replaceWhere idempotency",
+    "Add CDC MERGE pipeline handling insert, update and delete",
+    "Add schema evolution, time travel and restore examples",
+    "Add Delta maintenance SQL (OPTIMIZE, ZORDER, VACUUM, constraints)",
+    "Add Iceberg hidden partitioning and partition evolution script",
+    "Add sample CDC change feed",
+    "Document medallion design and Delta vs Iceberg selection notes"
+  ]
+}
