@@ -1,0 +1,17 @@
+{
+  "day": 11,
+  "date": "2026-11-26",
+  "topic": "Distributed Machine Learning at Scale with PySpark MLlib",
+  "commit_messages": [
+    "Scaffold Day-11 MLlib module",
+    "Add churn preprocessing pipeline (Imputer, indexers, encoder, scaler)",
+    "Add class-weighted RandomForest and GBT training",
+    "Add CrossValidator tuning on PR-AUC with parallelism",
+    "Add feature importance reporting and PipelineModel persistence",
+    "Add implicit-feedback ALS recommender",
+    "Add ranking evaluation and cold-start fallback",
+    "Add sample churn and add-on interaction datasets",
+    "Document distributed training mechanics and leakage safeguards",
+    "Add MLlib troubleshooting runbook"
+  ]
+}
