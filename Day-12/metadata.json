@@ -1,0 +1,18 @@
+{
+  "day": 12,
+  "date": "2026-11-27",
+  "topic": "End-to-End Capstone - Telecom CDR & Banking Fraud Real-Time Lakehouse Pipeline",
+  "commit_messages": [
+    "Scaffold Day-12 capstone module",
+    "Add central pipeline configuration and config loader",
+    "Add Kafka to Bronze streaming ingestion for CDR and payments",
+    "Add Silver validation, dedup and quarantine streams",
+    "Add Gold 5-minute payment KPI aggregation",
+    "Add skew-optimised Customer-360 build with hot-key salting",
+    "Add fraud model training pipeline with time-based split",
+    "Add real-time fraud scoring with rule and model ensemble alerts",
+    "Add Airflow DAG with sensors, branching and maintenance tasks",
+    "Add production spark-submit deployment script",
+    "Document capstone architecture, failure scenarios and run order"
+  ]
+}
