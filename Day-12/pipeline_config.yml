@@ -1,0 +1,40 @@
+platform:
+  environment: prod
+  lakehouse_root: hdfs:///lakehouse/hcl_converged
+  checkpoint_root: hdfs:///checkpoints/hcl_converged
+  models_root: hdfs:///models/hcl_converged
+kafka:
+  bootstrap_servers: broker1.hcl-bigdata.local:9092,broker2.hcl-bigdata.local:9092,broker3.hcl-bigdata.local:9092
+  topics:
+    cdr: telecom.cdr.events
+    payments: bank.card.transactions
+    fraud_alerts: bank.fraud.alerts
+  max_offsets_per_trigger: 1000000
+  starting_offsets: latest
+streaming:
+  trigger_bronze: 15 seconds
+  trigger_silver: 30 seconds
+  watermark_cdr: 10 minutes
+  watermark_payments: 15 minutes
+  dedup_window: 30 minutes
+tables:
+  bronze_cdr: ${platform.lakehouse_root}/bronze/cdr
+  bronze_payments: ${platform.lakehouse_root}/bronze/payments
+  silver_cdr: ${platform.lakehouse_root}/silver/cdr
+  silver_payments: ${platform.lakehouse_root}/silver/payments
+  quarantine: ${platform.lakehouse_root}/silver/quarantine
+  gold_customer360: ${platform.lakehouse_root}/gold/customer_360
+  gold_fraud_alerts: ${platform.lakehouse_root}/gold/fraud_alerts
+  gold_kpis_5m: ${platform.lakehouse_root}/gold/txn_kpis_5m
+  customer_dim: ${platform.lakehouse_root}/silver/customer_dim
+  rate_plan_dim: ${platform.lakehouse_root}/silver/rate_plan_dim
+fraud:
+  model_path: ${platform.models_root}/fraud/current
+  alert_threshold: 0.82
+  high_value_rule_inr: 100000
+  velocity_rule_count_10m: 8
+skew:
+  salt_buckets: 32
+  hot_key_ratio: 0.01
+privacy:
+  hash_salt_secret: hcl_pii_salt_v1
