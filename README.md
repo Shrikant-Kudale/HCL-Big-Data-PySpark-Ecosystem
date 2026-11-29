@@ -43,22 +43,5 @@ Sources (CDR switches, core banking, apps, logs)
 | [Day-11](Day-11) | 2026-11-26 | MLlib at scale | Pipelines, RF/GBT, CrossValidator, ALS |
 | [Day-12](Day-12) | 2026-11-27 | Capstone | Kafka -> Delta Medallion -> Customer-360 -> fraud scoring -> Airflow |
 
-## Folder Index
-Each `Day-XX/` folder contains `README.md` (concepts, execution internals, use cases, runbook), `metadata.json`, and the implementation files for that day.
-
-## Root Files
-- `repo_metadata.json` - repository metadata and the day-by-day manifest of folders, dates and files.
-- `backdate_commit_pipeline.py` - interactive script that creates a chronological commit history (see below).
-
-## Building the Commit History
-```bash
-python backdate_commit_pipeline.py
-# Enter minimum commits per day (e.g., 1): 2
-# Enter maximum commits per day (e.g., 8): 6
-git remote add origin https://github.com/<your-username>/HCL-Big-Data-PySpark-Ecosystem.git
-git push -u origin main
-```
-The script initialises Git on branch `main` if needed, creates a random number of commits per day within your range, timestamps them between 09:15 and 22:45 IST on the matching date, and always produces a real diff for each commit.
-
 ## Prerequisites to Run the Code on a Cluster
 Hadoop 3.3+, Spark 4.0.x (Java 17+, Scala 2.13), Kafka 3.7+/4.x, Hive 3.1/4.x, HBase 2.5+, Python 3.10+ with `pyspark`, `delta-spark`, `pyyaml`, `pandas`, `pyarrow`, `kafka-python`, `happybase`, `hdfs`; Airflow 2.9+ with the Spark provider.
